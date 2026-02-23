@@ -1,0 +1,71 @@
+.project-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.project-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.project-details {
+  padding: 20px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.project-title {
+  color: #1e293b;
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.duration-container {
+  display: flex;
+  align-items: center;
+}
+
+.calendar-icon {
+  color: #0967d2;
+  margin-right: 8px;
+  font-size: 18px;
+}
+
+.duration {
+  color: #475569;
+  font-size: 14px;
+  margin: 0;
+}
+
+.description {
+  color: #475569;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.visit-link {
+  color: #0967d2;
+  text-decoration: none;
+  font-weight: 500;
+  border: 1px solid #0967d2;
+  padding: 6px 12px;
+  border-radius: 4px;
+  display: inline-block;
+  font-size: 14px;
+}
+
+.visit-link:hover {
+  background-color: #0967d2;
+  color: #ffffff;
+}

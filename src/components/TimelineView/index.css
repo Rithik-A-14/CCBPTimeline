@@ -1,0 +1,23 @@
+.timeline-container {
+  font-family: 'Roboto', sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.main-heading {
+  color: #1e293b;
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.chrono-container {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .chrono-container {
+    padding: 0 10px;
+  }
+}
